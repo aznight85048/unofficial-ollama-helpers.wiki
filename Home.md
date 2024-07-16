@@ -73,7 +73,7 @@ If the issue persists, the model might be too large for your system. Check the O
 
 ## Contributing
 
-We welcome contributions to improve this project. Please read our [Contributing Guide](CONTRIBUTING.md) to get started.
+We welcome contributions to improve this project.
 
 ## Related Projects
 
@@ -82,9 +82,11 @@ For a more advanced chat interface, check out the [promptGenAI](https://github.c
 ## FAQ
 
 **Q: What is `ollama serve`?**
+
 A: `ollama serve` is an API for serving machine learning models locally.
 
 **Q: Why do I need a proxy server?**
+
 A: The proxy server helps bypass CORS issues when accessing the Ollama Serve API from a browser.
 
 Feel free to reach out if you have any questions or need further assistance. Enjoy your journey with local LLMs!
