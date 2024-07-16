@@ -1,6 +1,6 @@
 # Welcome to the Unofficial-Ollama-Helpers Wiki!
 
-Welcome to the wiki for the **Unofficial Ollama Helpers** project! Here, you'll find comprehensive documentation, tutorials, and resources to help you get the most out of the tools in this repository. This wiki is a living document, and we encourage contributions to make it better for everyone. Below is a roadmap to get you started.
+Welcome to the wiki for the **Unofficial Ollama Helpers** project! Here, you'll find documentation, tutorials, and resources to help you get the most out of the tools in this repository. This wiki is a living document, and we encourage contributions to make it better for everyone. Below is a roadmap to get you started.
 
 ## Table of Contents
 
